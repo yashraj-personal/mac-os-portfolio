@@ -6,7 +6,7 @@
 export const USER_NAME = "YASH";
 
 // Icon links (GitHub / LinkedIn icons in Dock + Launchpad)
-export const GITHUB_URL = "https://github.com/yashraj-personal";
+export const GITHUB_URL = "https://github.com/yashraj-persona";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/yashraj3189/";
 
 export const DEVELOPER_CONTACT = {
